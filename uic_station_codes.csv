@@ -1,0 +1,370 @@
+uic_code,station_name
+5100001,Białogard
+5100002,Białystok
+5100003,Brzeg
+5100004,Brzeg Dolny
+5100005,Bydgoszcz Główna
+5100006,Bytom
+5100007,Częstochowa
+5100008,Duszniki-Zdrój
+5100009,Gdańsk Główny
+5100010,Gdynia Główna
+5100011,Gliwice
+5100012,Głogów
+5100013,Gniezno
+5100014,Gorzów Wielkopolski
+5100015,Inowrocław
+5100016,Jarocin
+5100017,Kalisz
+5100018,Kamieniec Ząbkowicki
+5100019,Karpacz
+5100020,Katowice
+5100021,Chałupki (Gr)
+5100022,Kielce Główne
+5100023,Kępno
+5100024,Koluszki
+5100025,Kołobrzeg
+5100026,Konin
+5100027,Koszalin
+5100028,Kraków Główny
+5100029,Krynica-Zdrój
+5100030,Krzyż
+5100031,Kudowa-Zdrój
+5100032,Kutno
+5100033,Kuźnica Białostocka
+5100034,Lądek Zdrój
+5100035,Legnica
+5100036,Leszno
+5100037,Lublin Główny
+5100038,Łódź Chojny
+5100039,Łódź Kaliska
+5100040,Malbork
+5100041,Muszyna
+5100042,Nowy Sącz
+5100043,Nowa Sól
+5100044,Nysa
+5100045,Olsztyn Główny
+5100046,Opole Główne
+5100047,Ostrów Wielkopolski
+5100048,Oświęcim
+5100049,Piła Główna
+5100050,Polanica-Zdrój
+5100051,Prudnik
+5100052,Radom Główny
+5100053,Siedlce
+5100054,Sieradz
+5100055,Słupsk
+5100056,Sopot
+5100057,Szczecin Główny
+5100058,Szklarska Poręba Górna
+5100059,Świnoujście
+5100061,Tczew
+5100062,Toruń Główny
+5100063,Ustka
+5100064,Wałbrzych Główny
+5100065,Warszawa Centralna
+5100066,Warszawa Wschodnia
+5100067,Warszawa Zachodnia
+5100068,Węgliniec
+5100069,Wrocław Główny
+5100070,Zabrze
+5100071,Zbąszynek
+5100072,Trzebinia
+5100073,Chorzów Miasto
+5100074,Tarnowskie Góry
+5100075,Iława Główna
+5100076,Strzelin
+5100077,Jaworzyna Śląska
+5100078,Marciszów
+5100079,Bolesławiec
+5100080,Oleśnica
+5100081,Poznań Główny
+5100082,Rzepin
+5100083,Kunowice
+5100084,Terespol
+5100085,Zgorzelec
+5100086,Biała Podlaska
+5100087,Małkinia
+5100088,Radomsko
+5100089,Augustów
+5100090,Rzepin Miasto
+5100091,Chabówka
+5100092,Chodzież
+5100093,Chabówka Stadion
+5100094,Choszczno
+5100095,Ciechanów
+5100096,Czerwieńsk
+5100097,Czyżew
+5100098,Dąbrowa Górnicza Ząbkowice
+5100099,Dęblin
+5100100,Działdowo
+5100101,Fosowskie
+5100102,Giżycko
+5100103,Godków
+5100105,Goleniów
+5100106,Gorzów Wielkopolski Wieprzyce
+5100107,Gryfice
+5100108,Gryfino
+5100109,Gryfów Śląski
+5100110,Grzmiąca
+5100111,Herby Nowe
+5100112,Herby Stare
+5100113,Jabłonowo Pomorskie
+5100114,Jedlina-Zdrój
+5100115,Jędrzejów
+5100116,Jordanów
+5100117,Kalety
+5100118,Kalwaria Zebrzydowska Lanckorona
+5100119,Kędzierzyn-Koźle
+5100120,Kętrzyn
+5100121,Kielce Herbskie
+5100122,Koniecpol
+5100123,Korsze
+5100124,Kościan
+5100125,Kowalewo Pomorskie
+5100126,Łobez
+5100127,Łapy
+5100128,Laskowice Pomorskie
+5100129,Lębork
+5100130,Skawina
+5100131,Sławno
+5100132,Sokółka
+5100133,Sosnowiec Główny
+5100134,Goleniów Park Przemysłowy
+5100135,Stare Bielice
+5100136,Stronie
+5100137,Zwierzyn
+5100138,Strzelce Opolskie
+5100139,Stróże
+5100140,Sucha Beskidzka
+5100141,Suwałki
+5100142,Świdwin
+5100143,Szamotuły
+5100144,Szczecin Dąbie
+5100145,Szczecin Gumieńce
+5100146,Szczecin Podjuchy
+5100147,Szczytno
+5100148,Szepietowo
+5100149,Trzcianka
+5100150,Trzebiatów
+5100151,Tunel
+5100152,Ustronie Morskie
+5100153,Wejherowo
+5100154,Włoszczowa
+5100155,Wołów
+5100156,Słupsk Północny
+5100157,Września
+5100158,Zakopane
+5100159,Zasieki
+5100160,Zduńska Wola Karsznice
+5100162,Ziębice
+5100164,Czerwonka
+5100165,Jelenia Góra Cieplice
+5100167,Łowicz Główny
+5100168,Łuków
+5100169,Stare Jabłonki
+5100172,Warszawa Gdańska
+5100173,Warszawa Grochów
+5100174,Mrozy
+5100175,Mysłowice
+5100176,Nałęczów
+5100177,Namysłów
+5100178,Nasielsk
+5100179,Nowa Ruda
+5100180,Nowogard
+5100181,Nowy Targ
+5100182,Oborniki Śląskie
+5100183,Oborniki Wielkopolskie
+5100185,Olesno Śląskie
+5100186,Pabianice Północne
+5100187,Otmuchów
+5100188,Pabianice
+5100189,Pilawa
+5100190,Piotrków Trybunalski
+5100191,Pisz
+5100192,Pleszew
+5100193,Płoty
+5100194,Prabuty
+5100195,Przeworsk
+5100196,Pisz Wschodni
+5100197,Sosnowiec Południowy
+5100198,Stargard
+5100199,Ścinawa
+5100201,Racławice Śląskie
+5100202,Rawicz
+5100203,Rogoźno Wielkopolskie
+5100204,Ruciane-Nida
+5100206,Rudna Gwizdanów
+5100207,Runowo Pomorskie
+5100208,Sędziszów
+5100209,Skarżysko-Kamienna
+5100210,Wałbrzych Miasto
+5100211,Żagań
+5100212,Zawiercie
+5100213,Jaworzno Szczakowa
+5100214,Kostrzyn
+5100215,Małaszewicze
+5100216,Ostróda
+5100218,Miechów
+5100219,Mława
+5100220,Mogilno
+5100221,Wysoka Kamieńska
+5100222,Zielona Góra Główna
+5100223,Ostrzeszów
+5100224,Lubań Śląski
+5100225,Międzylesie
+5100226,Poznań Starołęka
+5100227,Bochnia
+5100228,Dębica
+5100229,Rzeszów Główny
+5100230,Tarnów
+5100231,Zduńska Wola
+5100232,Zgorzelec Miasto
+5100233,Jarosław
+5100234,Przemyśl Główny
+5100235,Częstochowa Stradom
+5100236,Kluczbork
+5100237,Lubliniec
+5100238,Kraków Prokocim
+5100239,Szczecinek
+5100240,Kraków Płaszów
+5100241,Szczecinek Bugno
+5100242,Tuplice
+5100243,Żary
+5100244,Krzewina Zgorzelecka
+5100245,Oleśnica Rataje
+5100246,Warszawa Śródmieście PKP
+5100247,Kamień Pomorski
+5100248,Nidzica
+5100249,Piła Fabryczna
+5100250,Dąbrowa Górnicza
+5100251,Czechowice-Dziedzice
+5100252,Międzyzdroje
+5100253,Elbląg
+5100254,Nakło nad Notecią
+5100255,Wrocław Nadodrze
+5100256,Wieluń Dąbrowa
+5100257,Zabrzeg
+5100258,Koło
+5100259,Jelenia Góra
+5100260,Tychy
+5100261,Witnica
+5100262,Rybnik
+5100263,Racibórz
+5100264,Zebrzydowice
+5100265,Żary Muzyków
+5100270,Trzeciewnica
+5100276,Tychy Lodowisko
+5100277,Tychy Grota Roweckiego
+5100278,Tychy Aleja Bielska
+5100279,Wieliczka Bogucice
+5100280,Gdańsk Stadion Expo
+5100294,Skierniewice
+5100295,Dąbroszyn
+5100296,Kamień Mały
+5100297,Nowiny Wielkie
+5100298,Bogdaniec
+5100299,Łupowo
+5100301,Trakiszki
+5100302,Braniewo
+5100303,Chełm
+5100304,Chojnice
+5100305,Ełk
+5100306,Jasło
+5100307,Krotoszyn
+5100308,Lubin
+5100309,Małdyty
+5100310,Morąg
+5100311,Pasłęk
+5100312,Sanok
+5100313,Stalowa Wola
+5100314,Stalowa Wola Rozwadów
+5100315,Włocławek
+5100316,Bielsko-Biała Główna
+5100317,Łódź Fabryczna
+5100319,Będów
+5100320,Hordzieżka
+5100322,Wólka Kańska
+5100323,Legionowo Piaski
+5100324,Żugienie
+5100326,Głowno
+5100327,Mieszaki
+5100328,Tarnowiec Brzeski
+5100329,Głowno Północne
+5100330,Pruszków
+5100331,Tomaszów Mazowiecki
+5100332,Trzciniec
+5100334,Antoniówka
+5100335,Łódź Andrzejów
+5100336,Andrychów Górnica
+5100337,Anieliny
+5100338,Andrzejówka
+5100339,Aleksandrów Kujawski
+5100340,Andrychów
+5100341,Antoniów
+5100342,Antonin
+5100343,Izabelów
+5100344,Augustów Port
+5100345,Arcelin
+5100347,Augustówka
+5100349,Kutno Azory
+5100350,Babica
+5100351,Babiak
+5100352,Poznań Podolany
+5100353,Złotniki Grzybowe
+5100354,Złotkowo
+5100355,Basznia Dolna
+5100356,Bogdanowo
+5100357,Boża Wola
+5100358,Ustka Uroczysko
+5100359,Barchów
+5100360,Baciuty
+5100361,Bajtkowo
+5100363,Balin
+5100364,Białystok Nowe Miasto
+5100365,Hryniewicze
+5100366,Baborówko
+5100367,Bardo Przyłęk
+5100368,Orzechowicze
+5100369,Basznia
+5100370,Batowice Lubańskie (NŻ)
+5100371,Bąków
+5100372,Baby
+5100373,Baboszewo
+5100374,Jelenia Góra Zabobrze
+5100375,Jelenia Góra Przemysłowa (NŻ)
+5100376,Brzoza Bydgoska
+5100377,Mokronos Górny
+5100378,Lubin Stadion
+5100379,Bielsko-Biała Leszczyny
+5100380,Bielsko-Biała Lipnik
+5100381,Bielsko-Biała Mikuszowice
+5100382,Biały Bór
+5100383,Bielsko-Biała Północ
+5100384,Bielawa Zachodnia
+5100385,Bielawa Centralna
+5100386,Brzeźnica Bychawska
+5100388,Belęcin Wielkopolski
+5100392,Barcice
+5100393,Bogoniowice Ciężkowice
+5100396,Brzeźno Człuchowskie
+5100397,Boczów
+5100399,Brody Iłżeckie
+5100400,Budki Nowe
+5100401,Brodnica
+5100402,Stary Broniszew
+5100403,Bełżec Drugi
+5100404,Biały Dunajec
+5100405,Brody Warszawskie
+5100406,Bartodzieje
+5100407,Bedoń
+5100408,Cykarzew Północny
+5100409,Repczyce
+5100411,Bełchów
+5100412,Podchojny
+5100413,Bełsznica
+5100414,Będzino
+5100415,Berezów
+5100416,Besko
+5100417,Sosnowiec Jęzor Południowy
+5100418,Zabrze Maciejów
