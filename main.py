@@ -6,7 +6,7 @@ import csv
 import requests
 from bs4 import BeautifulSoup
 
-USER_AGENT = "Netcompany-Cortex/1.0 (+contact: your-email@example.com)"
+USER_AGENT = "Michal Raczkiewicz (+contact: michal.raczkiewicz0@gmail.com)"
 BASE_URL = "https://rozklad.pkp.pl/pl/sq"
 
 OUTPUT_CSV = "uic_station_codes.csv"
