@@ -10,7 +10,7 @@ USER_AGENT = "Michal Raczkiewicz (+contact: michal.raczkiewicz0@gmail.com)"
 BASE_URL = "https://rozklad.pkp.pl/pl/sq"
 
 OUTPUT_CSV = "uic_station_codes.csv"
-RATE_LIMIT_SECONDS = 0.01
+RATE_LIMIT_SECONDS = 0.1
 
 def build_url(code, date_str, time_str):
     params = {
