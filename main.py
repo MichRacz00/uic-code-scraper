@@ -10,7 +10,7 @@ USER_AGENT = "Michal Raczkiewicz (+contact: michal.raczkiewicz0@gmail.com)"
 BASE_URL = "https://rozklad.pkp.pl/pl/sq"
 
 OUTPUT_CSV = "uic_station_codes.csv"
-RATE_LIMIT_SECONDS = 0.1  # ~1 req/sec; adjust if allowed
+RATE_LIMIT_SECONDS = 0.01
 
 def build_url(code, date_str, time_str):
     params = {
@@ -85,6 +85,9 @@ def main():
                     writer.writerow([code, station_name])
                     print(f"{code} {station_name}")
                 time.sleep(RATE_LIMIT_SECONDS)
+
+                if suffix % 10000 == 0:
+                    print(suffix)
 
     print(f"Done. Results saved to {OUTPUT_CSV}")
 
